@@ -1,10 +1,11 @@
 # Initial findings
 
-<link to the latest Travis build of your fork>
+https://travis-ci.org/ysahil97/AndroidAutoLayout
 
-<link to the generated .coafile on https://clbin.com>
+https://clbin.com/4obgy
+https://clbin.com/hxRmu
 
-Status: Green or Red
+Status: Red
 
 ## File types
 
